@@ -19,6 +19,7 @@ $ cargo test           # every lesson's tests
 |---|---|---|
 | 1 | A message recorded today | [lessons/01-recorded.md](lessons/01-recorded.md) |
 | 2 | What a quantum computer breaks | [lessons/02-quantum.md](lessons/02-quantum.md) |
+| 3 | A secret hidden in noisy arithmetic | [lessons/03-lattice.md](lessons/03-lattice.md) |
 
 More lessons are added one at a time.
 

@@ -89,8 +89,8 @@ leaks them: with an even period `r`, `gcd(a^(r/2) - 1, n)` is a factor of `n`. F
 12,600 and the factors fall out at once.
 
 So factoring is as hard as finding a period. Step 3 finds periods the ordinary way, one multiplication at a time:
-580 steps for a 12-bit modulus, 34 million for a 28-bit one. The count follows the size of `n` itself, so every
-extra bit roughly doubles the work, and a 2048-bit modulus is out of reach.
+580 steps for a 12-bit modulus, 34 million for a 28-bit one. The count is uneven, because the period depends on
+the primes, but it follows the size of `n` itself, not the number of its digits. A 2048-bit modulus is out of reach.
 
 ## D · What each algorithm really does
 

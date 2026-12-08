@@ -2,11 +2,18 @@
 //!
 //!   cargo run -- 1      runs lesson 1
 //!   cargo run           lists the lessons
-use rust_pqc_enterprise_demo::{lesson01_recorded, lesson02_quantum};
+use rust_pqc_enterprise_demo::{
+    lesson01_recorded, lesson02_quantum, lesson03_lattice,
+};
 
-const LESSONS: [(&str, &str, fn()); 2] = [
+const LESSONS: [(&str, &str, fn()); 3] = [
     ("1", "A message recorded today", lesson01_recorded::run),
     ("2", "What a quantum computer breaks", lesson02_quantum::run),
+    (
+        "3",
+        "A secret hidden in noisy arithmetic",
+        lesson03_lattice::run,
+    ),
 ];
 
 fn main() {
