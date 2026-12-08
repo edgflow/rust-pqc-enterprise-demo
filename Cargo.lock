@@ -356,7 +356,9 @@ dependencies = [
  "rand_core",
  "sha2",
  "slh-dsa",
+ "subtle",
  "x25519-dalek",
+ "zeroize",
 ]
 
 [[package]]

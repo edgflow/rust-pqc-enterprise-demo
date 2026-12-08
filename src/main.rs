@@ -25,6 +25,11 @@ const LESSONS: &[(&str, &str, fn())] = &[
         "Three standards, and which to pick",
         lessons::lesson04_standards::run,
     ),
+    (
+        "5",
+        "What a crypto crate must refuse",
+        lessons::lesson05_foundations::run,
+    ),
 ];
 
 fn main() {
