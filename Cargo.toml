@@ -12,7 +12,7 @@ chacha20poly1305 = "=0.11.0"
 getrandom = { version = "=0.4.4", features = ["sys_rng"] }
 hkdf = "=0.13.0"
 ml-dsa = { version = "=0.1.2", features = ["getrandom"] }
-ml-kem = { version = "=0.3.4", features = ["getrandom"] }
+ml-kem = { version = "=0.3.4", features = ["getrandom", "zeroize"] }
 rand_core = "=0.10.1"
 sha2 = "=0.11.3"
 slh-dsa = "=0.2.0"

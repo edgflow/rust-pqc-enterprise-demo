@@ -12,6 +12,8 @@ pub enum Error {
     /// Bytes of the wrong length where a fixed length is required.
     /// Lengths are public, so they may be reported.
     InvalidLength { expected: usize, got: usize },
+    /// Bytes of the right length that are not a valid key.
+    InvalidKey,
     /// A decryption or verification did not succeed. Deliberately says
     /// nothing more.
     Rejected,
@@ -24,6 +26,7 @@ impl fmt::Display for Error {
             Error::InvalidLength { expected, got } => {
                 write!(f, "expected {expected} bytes, got {got}")
             }
+            Error::InvalidKey => write!(f, "not a valid key"),
             Error::Rejected => write!(f, "rejected"),
         }
     }

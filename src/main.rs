@@ -30,6 +30,11 @@ const LESSONS: &[(&str, &str, fn())] = &[
         "What a crypto crate must refuse",
         lessons::lesson05_foundations::run,
     ),
+    (
+        "6",
+        "ML-KEM: what it gives, what it does not",
+        lessons::lesson06_ml_kem::run,
+    ),
 ];
 
 fn main() {

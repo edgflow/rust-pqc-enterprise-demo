@@ -22,6 +22,7 @@ $ cargo test           # every lesson's tests
 | 3 | A secret hidden in noisy arithmetic | [lessons/03-lattice.md](lessons/03-lattice.md) |
 | 4 | Three standards, and which to pick | [lessons/04-standards.md](lessons/04-standards.md) |
 | 5 | What a crypto crate must refuse | [lessons/05-foundations.md](lessons/05-foundations.md) |
+| 6 | ML-KEM: what it gives, what it does not | [lessons/06-ml-kem.md](lessons/06-ml-kem.md) |
 
 More lessons are added one at a time.
 
