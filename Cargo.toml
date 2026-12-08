@@ -9,6 +9,16 @@ publish = false
 
 [dependencies]
 chacha20poly1305 = "=0.11.0"
+getrandom = { version = "=0.4.4", features = ["sys_rng"] }
 hkdf = "=0.13.0"
+ml-dsa = { version = "=0.1.2", features = ["getrandom"] }
+ml-kem = { version = "=0.3.4", features = ["getrandom"] }
+rand_core = "=0.10.1"
 sha2 = "=0.11.3"
+slh-dsa = "=0.2.0"
 x25519-dalek = { version = "=3.0.0", features = ["getrandom", "static_secrets"] }
+
+# The cryptography is in the dependencies. Optimize them in debug builds
+# too, or hash-based signatures take minutes instead of seconds.
+[profile.dev.package."*"]
+opt-level = 3
