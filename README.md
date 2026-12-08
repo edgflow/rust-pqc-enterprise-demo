@@ -1,0 +1,29 @@
+# rust-pqc-enterprise-demo
+
+Post-quantum cryptography in Rust, as engineering. Two organizations, Harbor
+Bank and Atlas Freight, exchange one sealed `Envelope`. The course follows
+that envelope: first protected the way most systems are today, then with
+ML-KEM (FIPS 203), HKDF and an authenticated cipher, then signed with ML-DSA
+(FIPS 204) and SLH-DSA (FIPS 205).
+
+Every lesson is a module with a `run` function, a write-up in `lessons/`, and
+tests.
+
+```console
+$ cargo run            # lists the lessons
+$ cargo run -- 1       # runs lesson 1
+$ cargo test           # every lesson's tests
+```
+
+| # | Lesson | Write-up |
+|---|---|---|
+| 1 | A message recorded today | [lessons/01-recorded.md](lessons/01-recorded.md) |
+
+More lessons are added one at a time.
+
+Rust 1.100.1 (pinned in `rust-toolchain.toml`). Dependency versions are
+pinned exactly in `Cargo.toml`.
+
+**This is a teaching project.** It uses maintained cryptographic crates and
+writes no cipher of its own, but it has had no independent security review
+and is not production-ready.
