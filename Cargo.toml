@@ -24,3 +24,11 @@ zeroize = "=1.9.2"
 # too, or hash-based signatures take minutes instead of seconds.
 [profile.dev.package."*"]
 opt-level = 3
+
+[dev-dependencies]
+criterion = "=0.8.2"
+serde_json = "=1.0.157"
+
+[[bench]]
+name = "kem"
+harness = false

@@ -40,6 +40,11 @@ const LESSONS: &[(&str, &str, fn())] = &[
         "From a shared secret to a sealed envelope",
         lessons::lesson07_session::run,
     ),
+    (
+        "8",
+        "How do we know it is right, and how fast",
+        lessons::lesson08_review::run,
+    ),
 ];
 
 fn main() {
