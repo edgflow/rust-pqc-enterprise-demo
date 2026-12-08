@@ -1,0 +1,10 @@
+[package]
+name = "rust-pqc-enterprise-demo"
+version = "0.1.0"
+description = "Post-quantum cryptography in Rust: one sealed envelope between two organizations"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT"
+publish = false
+
+[dependencies]
