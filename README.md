@@ -18,6 +18,7 @@ $ cargo test           # every lesson's tests
 | # | Lesson | Write-up |
 |---|---|---|
 | 1 | A message recorded today | [lessons/01-recorded.md](lessons/01-recorded.md) |
+| 2 | What a quantum computer breaks | [lessons/02-quantum.md](lessons/02-quantum.md) |
 
 More lessons are added one at a time.
 
