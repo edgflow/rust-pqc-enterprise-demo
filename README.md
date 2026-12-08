@@ -23,6 +23,7 @@ $ cargo test           # every lesson's tests
 | 4 | Three standards, and which to pick | [lessons/04-standards.md](lessons/04-standards.md) |
 | 5 | What a crypto crate must refuse | [lessons/05-foundations.md](lessons/05-foundations.md) |
 | 6 | ML-KEM: what it gives, what it does not | [lessons/06-ml-kem.md](lessons/06-ml-kem.md) |
+| 7 | From a shared secret to a sealed envelope | [lessons/07-session.md](lessons/07-session.md) |
 
 More lessons are added one at a time.
 

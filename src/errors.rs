@@ -14,6 +14,10 @@ pub enum Error {
     InvalidLength { expected: usize, got: usize },
     /// Bytes of the right length that are not a valid key.
     InvalidKey,
+    /// A valid key, but not the one we were told to expect.
+    UntrustedKey,
+    /// This key has sealed as many messages as it safely can.
+    KeyExhausted,
     /// A decryption or verification did not succeed. Deliberately says
     /// nothing more.
     Rejected,
@@ -27,6 +31,8 @@ impl fmt::Display for Error {
                 write!(f, "expected {expected} bytes, got {got}")
             }
             Error::InvalidKey => write!(f, "not a valid key"),
+            Error::UntrustedKey => write!(f, "not the expected key"),
+            Error::KeyExhausted => write!(f, "key exhausted"),
             Error::Rejected => write!(f, "rejected"),
         }
     }

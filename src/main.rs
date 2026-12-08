@@ -35,6 +35,11 @@ const LESSONS: &[(&str, &str, fn())] = &[
         "ML-KEM: what it gives, what it does not",
         lessons::lesson06_ml_kem::run,
     ),
+    (
+        "7",
+        "From a shared secret to a sealed envelope",
+        lessons::lesson07_session::run,
+    ),
 ];
 
 fn main() {
